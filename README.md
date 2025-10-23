@@ -1,40 +1,59 @@
 [![MasterHead](Image.png)](Image.png)
 <h1 align="center">Hola 👋, Soy Sebastian Santana </h1>
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Time+New+Roman&color=515776&size=25&center=true&vCenter=true&width=600&height=100&lines=I+am+an+Software+Engineer;Junior+Developer;Web+Developer"></a>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Time+New+Roman&color=515776&size=25&center=true&vCenter=true&width=600&height=100&lines=Software+Engineer;Junior+Web+Developer;Frontend+Enthusiast"/>
+  </a>
 </p>
 
-<h3 align="center">💻 Desarrollador Front-End | Apasionado por la crear interfaces agradables para el usuario 💡</h3>
+<h3 align="center">💻 Desarrollador Front-End | Apasionado por crear interfaces intuitivas y atractivas 💡</h3>
 
 ---
 
-### 🧠 Acerca de mí
-Soy un desarrollador con pasión por la creación de soluciones tecnológicas eficientes y elegantes.  
-Me encanta aprender constantemente, experimentar con nuevas herramientas y compartir conocimientos con la comunidad.
+## 🧠 Sobre Mí
 
-- 🌱 Actualmente profundizando en **arquitectura de software** y **mejores prácticas de desarrollo**  
-- 🚀 Enfocado en construir proyectos con **impacto real**  
-- 🎯 Buscando siempre **mejorar la experiencia del usuario**  
-- ⚡ Fun fact: No empiezo el día sin una taza de café ☕  
+Soy un estudiante de Ingeniería de Software con un enfoque en desarrollo web y un interés creciente en tecnologías emergentes. Me apasiona crear soluciones tecnológicas eficientes, aprender nuevas herramientas y colaborar en proyectos que generen impacto.
 
----
+- 🌱 **Explorando**: Arquitectura de software, ASP.NET Core y Blazor  
+- 🚀 **Enfocado en**: Construir proyectos con impacto real y mejorar la experiencia del usuario  
+- ⚡ **Fun fact**: Mi día no arranca sin una buena taza de café ☕  
+- 🎯 **Valores**: Responsabilidad, adaptabilidad y compromiso con la calidad técnica  
 
-### 🛠️ Tecnologías que manejo:
 
+## 🛠️ Tecnologías y Herramientas
+
+### Lenguajes
 <p align="center">
-  <!-- Lenguajes -->
   <img src="https://skillicons.dev/icons?i=php,python,java,html,css,js" />
 </p>
 
-### ⚡ Frameworks y herramientas: 
+### Frameworks y Herramientas
 <p align="center">
-  <!-- Frameworks y herramientas -->
   <img src="https://skillicons.dev/icons?i=git,github,mysql,postgresql,vscode" />
+</p>
+
+
+
+## 🎓 Aprendizaje
+- **Desarrollo web**: PHP, JavaScript, Java, Python, PostgreSQL, MySQL  
+- **Proyectos**: **[Colaboración en un Sistema de Gestión de Eventos  ](https://github.com/SebasIsd/Proyecto2P_Event)**
+- **Aprendizaje continuo**: Explorando ASP.NET Core, Blazor y React.  
+- **Valores profesionales**: Responsabilidad, adaptabilidad y enfoque en la satisfacción del cliente  
+
+**Objetivo**: Busco oportunidades para contribuir con mis habilidades en un entorno innovador y seguir creciendo como desarrollador.
+
+---
+
+## 📊 Estadísticas de GitHub
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sebasisd&show_icons=true&theme=radical" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sebasisd&layout=compact&theme=radical" alt="Top Languages" />
 </p>
 
 ---
 
-### 📫 Contacto
+### 📫 Conéctate Conmigo
 
 <p align="center">
   <a href="mailto:sdsnt2003@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -42,7 +61,4 @@ Me encanta aprender constantemente, experimentar con nuevas herramientas y compa
 </p>
 
 ---
-
-### 🖤 "El código limpio no es solo un objetivo, es una filosofía de trabajo."
-
----
+*"El código limpio no es solo un objetivo, es una forma de vida."*
